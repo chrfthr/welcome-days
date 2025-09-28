@@ -1,0 +1,18 @@
+nan-fill-age: '0' # step 1
+selected-features: # step 2
+  - PassengerId
+  - Survived
+  - Pclass
+  - Sex
+  - Age
+  - SibSp
+  - Parch
+  - Fare
+  - Embarked
+  #- Ticket
+  #- Cabin
+  #- Name
+encoding-method: 'One-Hot' # step 3
+scaling-method: 'Min-Max' # step 4
+model: KNN # step 5
+team-name: 'DataScienceTeam'
